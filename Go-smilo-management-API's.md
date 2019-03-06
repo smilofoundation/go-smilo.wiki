@@ -1,0 +1,1 @@
+Moved: [Management APIs](https://github.com/Smilo-platform/go-smilo/wiki/Management-APIs)
