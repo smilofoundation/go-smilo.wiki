@@ -1,5 +1,4 @@
-* User documentation can be found at our [Smilo User Guide and reference manual](http://smilo.gitbooks.io/frontier-guide/content/).
-* For the API reference and developer documentation head over to the auto generated [GoDoc](https://godoc.org/github.com/Smilo-platform/go-smilo) documentation.
+* For the API reference and developer documentation head over to the auto generated [GoDoc](https://godoc.org/github.com/Smilo-platform/go-smilo/src/blockchain/smilobft) documentation.
 
 This is the Wiki for the official Smilo golang implementation. For generic Smilo-related information (whitepaper, yellow paper, protocol and interface specs, APIs, DAPP development guides, etc) see the [Smilo main wiki](https://github.com/Smilo-platform/wiki/wiki). 
 
