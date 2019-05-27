@@ -1,4 +1,4 @@
-[
+```[
 	{
 		"constant": true,
 		"inputs": [
@@ -18,4 +18,4 @@
 		"type": "function",
 		"stateMutability": "view"
 	}
-]
+]```
