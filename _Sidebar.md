@@ -22,7 +22,7 @@
 
 [Management API](https://github.com/Smilo-platform/go-smilo/wiki/Management-APIs)
 
-[JSON-RPC server](https://github.com/Smilo-platform/wiki/wiki/JSON-RPC)
+[JSON-RPC server](https://github.com/Smilo-platform/go-smilo/wiki/JSON-RPC)
 
 ### Issues
 
