@@ -24,6 +24,9 @@
 
 [JSON-RPC server](https://github.com/Smilo-platform/go-smilo/wiki/JSON-RPC)
 
+[RLP](https://github.com/Smilo-platform/go-smilo/wiki/RLP)
+
+
 ### Issues
 
 [FAQ](https://github.com/Smilo-platform/go-smilo/wiki/FAQ)
