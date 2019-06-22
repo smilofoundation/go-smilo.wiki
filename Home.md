@@ -12,5 +12,6 @@ Main entry points:
 * [Private Network](https://github.com/Smilo-platform/go-smilo/wiki/Private-network)
 * [Developers' Guide](https://github.com/Smilo-platform/go-smilo/wiki/Developers'-Guide)
 * [Whisper v6](https://github.com/Smilo-platform/go-smilo/wiki/Whisper)
+* [Donating](https://github.com/Smilo-platform/go-smilo/wiki/Become-a-donor---Smilo-Foundation)
 
 Sidebar lists all pages.
