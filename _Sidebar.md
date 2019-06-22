@@ -44,3 +44,6 @@
 [Native DApps](https://github.com/Smilo-platform/go-smilo/wiki/Native-DApps:-Go-bindings-to-Smilo-contracts)
 
 [Active go-smilo projects](https://github.com/Smilo-platform/go-smilo/wiki/Active-go-smilo-projects)
+
+## Donating
+[Become a donor](https://github.com/Smilo-platform/go-smilo/wiki/Become-a-donor---Smilo-Foundation)
