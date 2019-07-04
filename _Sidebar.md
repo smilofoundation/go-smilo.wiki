@@ -1,4 +1,6 @@
-[Main Smilo Wiki](https://github.com/Smilo-platform/wiki/wiki)
+[GO-SMILO Wiki](https://github.com/Smilo-platform/go-smilo/wiki)
+
+[Smilo Foundation Wiki](https://github.com/Smilo-platform/wiki/wiki)
 
 ### Install and build  
 
