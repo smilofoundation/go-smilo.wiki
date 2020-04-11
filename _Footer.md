@@ -1,1 +1,1 @@
-`golang <3`
+`go-ethereum <3`
