@@ -1,3 +1,5 @@
+[GO-SMILO Wiki](https://github.com/smilofoundation/go-smilo/wiki)
+
 [Main Smilo Wiki](https://github.com/smilofoundation/wiki/wiki)
 
 ### Install and build  
@@ -24,6 +26,8 @@
 
 [JSON-RPC server](https://github.com/smilofoundation/wiki/wiki/JSON-RPC)
 
+[RLP](https://github.com/smilofoundation/go-smilo/wiki/RLP)
+
 ### Issues
 
 [FAQ](https://github.com/smilofoundation/go-smilo/wiki/FAQ)
@@ -41,3 +45,6 @@
 [Native DApps](https://github.com/smilofoundation/go-smilo/wiki/Native-DApps:-Go-bindings-to-Smilo-contracts)
 
 [Active go-smilo projects](https://github.com/smilofoundation/go-smilo/wiki/Active-go-smilo-projects)
+
+## Donating
+[Become a donor](https://github.com/smilofoundation/go-smilo/wiki/Become-a-donor---Smilo-Foundation)
