@@ -1,5 +1,5 @@
 **NOTE: These instructions are for people who want to contribute Go source code changes.
-If you just want to run smilo, use the normal [Installation Instructions](https://github.com/Smilo-platform/go-smilo/wiki/Building-Smilo)**
+If you just want to run smilo, use the normal [Installation Instructions](https://github.com/smilofoundation/go-smilo/wiki/Building-Smilo)**
 
 This document is the entry point for developers of the Go implementation of Smilo. Developers here refer to the hands-on: who are interested in build, develop, debug, submit a bug report or pull request or contribute code to go-smilo.
 
@@ -7,16 +7,16 @@ This document is the entry point for developers of the Go implementation of Smil
 
 ### Go Environment
 
-We assume that you have [`go` v1.8 installed](https://github.com/Smilo-platform/go-smilo/wiki/Installing-Go), and `GOPATH` is set.
+We assume that you have [`go` v1.8 installed](https://github.com/smilofoundation/go-smilo/wiki/Installing-Go), and `GOPATH` is set.
 
-**Note**:You must have your working copy under `$GOPATH/src/github.com/Smilo-platform/go-smilo`.
+**Note**:You must have your working copy under `$GOPATH/src/github.com/smilofoundation/go-smilo`.
 
 Since `go` does not use relative path for import, working in any other directory will have no effect, since the import paths will be appended to `$GOPATH/src`, and if the lib does not exist, the version at master HEAD will be downloaded.
 
 Most likely you will be working from your fork of `go-smilo`, let's say from `github.com/nirname/go-smilo`. Clone or move your fork into the right place:
 
 ```
-git clone git@github.com:nirname/go-smilo.git $GOPATH/src/github.com/Smilo-platform/go-smilo
+git clone git@github.com:nirname/go-smilo.git $GOPATH/src/github.com/smilofoundation/go-smilo
 ```
 
 ### Managing Vendored Dependencies
@@ -46,7 +46,7 @@ go-smilo exectuables can be built individually. To build just geth, use:
 go install -v ./cmd/geth
 ```
 
-Read about cross compilation of go-smilo [here](https://github.com/Smilo-platform/go-smilo/wiki/Cross-compiling-Smilo).
+Read about cross compilation of go-smilo [here](https://github.com/smilofoundation/go-smilo/wiki/Cross-compiling-Smilo).
 
 ### Git flow
 
@@ -81,7 +81,7 @@ for more see [go test flags](http://golang.org/cmd/go/#hdr-Description_of_testin
 ### Metrics and monitoring
 
 `geth` can do node behaviour monitoring, aggregation and show performance metric charts. 
-Read about [metrics and monitoring](https://github.com/Smilo-platform/go-smilo/wiki/Metrics-and-Monitoring)
+Read about [metrics and monitoring](https://github.com/smilofoundation/go-smilo/wiki/Metrics-and-Monitoring)
 
 ### Getting Stack Traces
 
@@ -123,7 +123,7 @@ PRs need to be based on and opened against the `master` branch (unless by explic
 agreement, you contribute to a complex feature branch).
 
 Your PR will be reviewed according to the [Code Review
-Guidelines](https://github.com/Smilo-platform/go-smilo/wiki/Code-Review-Guidelines).
+Guidelines](https://github.com/smilofoundation/go-smilo/wiki/Code-Review-Guidelines).
 
 We encourage a PR early approach, meaning you create the PR the earliest even without the
 fix/feature. This will let core devs and other volunteers know you picked up an issue.
@@ -131,8 +131,8 @@ These early PRs should indicate 'in progress' status.
 
 ## Dev Tutorials (mostly outdated)
 
-* [Private networks, local clusters and monitoring](https://github.com/Smilo-platform/go-smilo/wiki/Setting-up-private-network-or-local-cluster)
+* [Private networks, local clusters and monitoring](https://github.com/smilofoundation/go-smilo/wiki/Setting-up-private-network-or-local-cluster)
 
-* [P2P 101](https://github.com/Smilo-platform/go-smilo/wiki/Peer-to-Peer): a tutorial about setting up and creating a p2p server and p2p sub protocol.
+* [P2P 101](https://github.com/smilofoundation/go-smilo/wiki/Peer-to-Peer): a tutorial about setting up and creating a p2p server and p2p sub protocol.
 
-* [How to Whisper](https://github.com/Smilo-platform/go-smilo/wiki/How-to-Whisper): an introduction to whisper.
+* [How to Whisper](https://github.com/smilofoundation/go-smilo/wiki/How-to-Whisper): an introduction to whisper.

@@ -65,7 +65,7 @@ The entire output of an raw EVM opcode trace is a JSON object having a few metad
 
 ### Generating basic traces
 
-To generate a raw EVM opcode trace, `go-smilo` provides a few [RPC API endpoints](https://github.com/Smilo-platform/go-smilo/wiki/Management-APIs), out of which the most commonly used is [`debug_traceTransaction`](https://github.com/Smilo-platform/go-smilo/wiki/Management-APIs#debug_tracetransaction). 
+To generate a raw EVM opcode trace, `go-smilo` provides a few [RPC API endpoints](https://github.com/smilofoundation/go-smilo/wiki/Management-APIs), out of which the most commonly used is [`debug_traceTransaction`](https://github.com/smilofoundation/go-smilo/wiki/Management-APIs#debug_tracetransaction). 
 
 In its simplest form, `traceTransaction` accepts a transaction hash as its sole argument, traces the transaction, aggregates all the generated data and returns it as a **large** JSON object. A sample invocation from the Geth console would be:
 
@@ -126,7 +126,7 @@ Say you want to do a trace on block `B`. Now there are a couple of cases:
 
 Here's what happens in each respective case:
 
-1. Geth will regenerate the desired state by replaying blocks from the closest point in time before `B` where it has full state. This defaults to [`128`](https://github.com/Smilo-platform/go-smilo/blob/master/eth/api_tracer.go#L52) blocks max, but you can specify more in the actual call `... "reexec":1000 .. }` to the tracer. 
+1. Geth will regenerate the desired state by replaying blocks from the closest point in time before `B` where it has full state. This defaults to [`128`](https://github.com/smilofoundation/go-smilo/blob/master/eth/api_tracer.go#L52) blocks max, but you can specify more in the actual call `... "reexec":1000 .. }` to the tracer. 
 2. Sorry, can't be done without replaying from genesis.   
 3. Same as 1)
 4. Does not need to replay anything, can immediately load up the state and serve the request. 

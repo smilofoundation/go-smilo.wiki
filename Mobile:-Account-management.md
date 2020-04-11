@@ -17,7 +17,7 @@ The important thing to know when using the encrypted keystore is that the crypto
 
 As such, *light* is more suitable for mobile applications, but you should be aware of the trade-offs nonetheless.
 
-*For those interested in the cryptographic and/or implementation details, the key-store uses the `secp256k1` elliptic curve as defined in the [Standards for Efficient Cryptography](http://www.secg.org/sec2-v2.pdf), implemented by the [`libsecp256k`](https://github.com/bitcoin-core/secp256k1) library and wrapped by [`github.com/Smilo-platform/go-smilo/accounts`](https://godoc.org/github.com/Smilo-platform/go-smilo/accounts). Accounts are stored on disk in the [Web3 Secret Storage](https://github.com/Smilo-platform/wiki/wiki/Web3-Secret-Storage-Definition) format.*
+*For those interested in the cryptographic and/or implementation details, the key-store uses the `secp256k1` elliptic curve as defined in the [Standards for Efficient Cryptography](http://www.secg.org/sec2-v2.pdf), implemented by the [`libsecp256k`](https://github.com/bitcoin-core/secp256k1) library and wrapped by [`github.com/smilofoundation/go-smilo/accounts`](https://godoc.org/github.com/smilofoundation/go-smilo/accounts). Accounts are stored on disk in the [Web3 Secret Storage](https://github.com/smilofoundation/wiki/wiki/Web3-Secret-Storage-Definition) format.*
 
 ### Keystores on Android (Java)
 
@@ -60,7 +60,7 @@ The last two arguments of the `GethNewKeyStore` factory method are the crypto pa
 
 Having created an encrypted keystore for your Smilo accounts, you can use this for the entire account lifecycle requirements of your mobile application. This includes the basic functionality of creating new accounts and deleting existing ones; as well as the more advanced functionality of updating access credentials, exporting existing accounts, and importing them on another device.
 
-Although the keystore defines the encryption strength it uses to store your accounts, there is no global master password that can grant access to all of them. Rather each account is maintained individually, and stored on disk in its [encrypted format](https://github.com/Smilo-platform/wiki/wiki/Web3-Secret-Storage-Definition) individually, ensuring a much cleaner and stricter separation of credentials.
+Although the keystore defines the encryption strength it uses to store your accounts, there is no global master password that can grant access to all of them. Rather each account is maintained individually, and stored on disk in its [encrypted format](https://github.com/smilofoundation/wiki/wiki/Web3-Secret-Storage-Definition) individually, ensuring a much cleaner and stricter separation of credentials.
 
 This individuality however means that any operation requiring access to an account will need to provide the necessary authentication credentials for that particular account in the form of a passphrase:
 

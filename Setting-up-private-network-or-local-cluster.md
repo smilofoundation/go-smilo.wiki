@@ -1,7 +1,7 @@
 This page describes how to set up a local cluster of nodes, advise how to make it private, and how to hook up your nodes on the eth-netstat network monitoring app. 
 A fully controlled smilo network is useful as a backend for network integration testing (core developers working on issues related to networking/blockchain synching/message propagation, etc or DAPP developers testing multi-block and multi-user scenarios).
 
-We assume you are able to build `geth` following the [build instructions](https://github.com/Smilo-platform/go-smilo/wiki/Building-Smilo)
+We assume you are able to build `geth` following the [build instructions](https://github.com/smilofoundation/go-smilo/wiki/Building-Smilo)
 
 ## Setting up multiple nodes
 
@@ -63,7 +63,7 @@ See [[the Private Network Page|Private network]] for more information.
 
 ### Setup bootnode
 
-The first time a node connects to the network it uses one of the predefined [bootnodes](https://github.com/Smilo-platform/go-smilo/blob/master/params/bootnodes.go). Through these bootnodes a node can join the network and find other nodes. In the case of a private cluster these predefined bootnodes are not of much use. Therefore go-smilo offers a bootnode implementation that can be configured and run in your private network.
+The first time a node connects to the network it uses one of the predefined [bootnodes](https://github.com/smilofoundation/go-smilo/blob/master/params/bootnodes.go). Through these bootnodes a node can join the network and find other nodes. In the case of a private cluster these predefined bootnodes are not of much use. Therefore go-smilo offers a bootnode implementation that can be configured and run in your private network.
 
 It can be run through the command.
 ```
@@ -110,7 +110,7 @@ I0216 10:01:40.094089 p2p/discover/udp.go:227] Listening, enode://890b6b5367ef60
 
 ## Monitoring your nodes
 
-[This page](https://github.com/Smilo-platform/wiki/wiki/Network-Status) describes how to use the [The Smilo (centralised) network status monitor (known sometimes as "eth-netstats")](http://stats.ethdev.com) to monitor your nodes.
+[This page](https://github.com/smilofoundation/wiki/wiki/Network-Status) describes how to use the [The Smilo (centralised) network status monitor (known sometimes as "eth-netstats")](http://stats.ethdev.com) to monitor your nodes.
 
-[This page](https://github.com/Smilo-platform/go-smilo/wiki/Setting-up-monitoring-on-local-cluster) or [this README](https://github.com/ethersphere/eth-utils) 
+[This page](https://github.com/smilofoundation/go-smilo/wiki/Setting-up-monitoring-on-local-cluster) or [this README](https://github.com/ethersphere/eth-utils) 
 describes how you set up your own monitoring service for a (private or public) local cluster.

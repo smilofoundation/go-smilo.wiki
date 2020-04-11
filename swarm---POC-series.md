@@ -1,5 +1,5 @@
 now project features and POC milestones are managed under
-https://github.com/Smilo-platform/go-smilo/projects/6
+https://github.com/smilofoundation/go-smilo/projects/6
 
 ## POC 0.1: plan bee
 
@@ -11,7 +11,7 @@ https://github.com/Smilo-platform/go-smilo/projects/6
 
 * [x] rebase on geth 1.5 edge
 * [x] small toynet deployed, see [network monitor](http://146.185.130.117/)
-* [x] support for separate url schemes for dns enabled, immutable and raw manifest - feature [#2279](https://github.com/Smilo-platform/go-smilo/issues/2279)
+* [x] support for separate url schemes for dns enabled, immutable and raw manifest - feature [#2279](https://github.com/smilofoundation/go-smilo/issues/2279)
 * [x] Smilo name service integration
 * [x] scripted network tests, cluster control framework
 * [x] algorithmic improvements on chunker split/join
@@ -33,11 +33,11 @@ The following features are prioritised for POC 3 (subject to change)
 * [ ] syncer rewrite - syncdb refactor to storage
 * [ ] mist integration
 * [ ] storage monitoring and parameter setting API for Mist swarm dashboard
-* [ ] bzz protocol should implement info for reporting - feature [#2042](https://github.com/Smilo-platform/go-smilo/issues/2042)
-* [x] improved peer propagation [#2044](https://github.com/Smilo-platform/go-smilo/issues/2044)
+* [ ] bzz protocol should implement info for reporting - feature [#2042](https://github.com/smilofoundation/go-smilo/issues/2042)
+* [x] improved peer propagation [#2044](https://github.com/smilofoundation/go-smilo/issues/2044)
 * [x] abstract network simulation framework 
 * [x] protocol stack abstraction, pluggable subprotocol components - (swap, hive/protocol, syncer, peers) for pss
-* [ ] new p2p API integration - feature [#2060](https://github.com/Smilo-platform/go-smilo/issues/2060)
+* [ ] new p2p API integration - feature [#2060](https://github.com/smilofoundation/go-smilo/issues/2060)
 * [ ] pss - unicast
 * [ ] swap rewrite
 * [ ] obfuscation for plausible deniability
@@ -49,9 +49,9 @@ The following features are prioritised for POC 3 (subject to change)
 * [ ] swear and swindle http://swarm-gateways.net/bzz:/swarm/ethersphere/orange-papers/1/sw%5E3.pdf
 * [ ] smash/crash proof of custody http://swarm-gateways.net/bzz:/swarm/ethersphere/orange-papers/2/smash.pdf
 * [ ] swarm DB support phase 0 - compact manifest trie and proof requests
-* [ ] [SWarm On-demand Retrieval Daemon](https://gist.github.com/zelig/aa6eb43615e12d834d9f) - feature [#2049](https://github.com/Smilo-platform/go-smilo/issues/2049) = sword. smilo state, contract storage, receipts, blocks on swarm
-* [x] ~implement (a reviewed version of) [EIP-26](https://github.com/Smilo-platform/EIPs/issues/26)~ obsoleted by ENS and the vickrey auction
-* [ ] swarm namereg/natspec rewrite - enhancement [#2048](https://github.com/Smilo-platform/go-smilo/issues/2048)
-* [x] ~solidity [contractInfo standard](https://github.com/Smilo-platform/solidity/pull/645) and contract source verification support~ https://www.reddit.com/r/smilo/comments/5d5lyd/first_contract_to_contain_swarm_hash_to_its/
+* [ ] [SWarm On-demand Retrieval Daemon](https://gist.github.com/zelig/aa6eb43615e12d834d9f) - feature [#2049](https://github.com/smilofoundation/go-smilo/issues/2049) = sword. smilo state, contract storage, receipts, blocks on swarm
+* [x] ~implement (a reviewed version of) [EIP-26](https://github.com/smilofoundation/EIPs/issues/26)~ obsoleted by ENS and the vickrey auction
+* [ ] swarm namereg/natspec rewrite - enhancement [#2048](https://github.com/smilofoundation/go-smilo/issues/2048)
+* [x] ~solidity [contractInfo standard](https://github.com/smilofoundation/solidity/pull/645) and contract source verification support~ https://www.reddit.com/r/smilo/comments/5d5lyd/first_contract_to_contain_swarm_hash_to_its/
 
 ## POC 0.5 

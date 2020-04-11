@@ -13,9 +13,9 @@ The default data directory locations are platform specific:
 
 Accounts are stored in the `keystore` subdirectory. The contents of this directories should be transportable between nodes, platforms, implementations (C++, Go, Python).
 
-To configure the location of the data directory, the `--datadir` parameter can be specified. See [CLI Options](https://github.com/Smilo-platform/go-smilo/wiki/Command-Line-Options) for more details.
+To configure the location of the data directory, the `--datadir` parameter can be specified. See [CLI Options](https://github.com/smilofoundation/go-smilo/wiki/Command-Line-Options) for more details.
 
-_**Note:** The [Ethash DAG](https://github.com/Smilo-platform/go-smilo/wiki/Mining#ethash-dag) is stored at `~/.ethash` (Mac/Linux) or `%APPDATA%\Ethash` (Windows) so that it can be reused by all clients. You can store this in a different location by using a symbolic link._
+_**Note:** The [Ethash DAG](https://github.com/smilofoundation/go-smilo/wiki/Mining#ethash-dag) is stored at `~/.ethash` (Mac/Linux) or `%APPDATA%\Ethash` (Windows) so that it can be reused by all clients. You can store this in a different location by using a symbolic link._
 
 ## Upgrades
 
@@ -55,7 +55,7 @@ Import binary-format blockchain exports with:
 geth import <filename>
 ```
 
-_See https://github.com/Smilo-platform/wiki/wiki/Blockchain-import-export for more info_
+_See https://github.com/smilofoundation/wiki/wiki/Blockchain-import-export for more info_
 
 
 And finally: **DO NOT FORGET YOUR PASSWORD** and **BACKUP YOUR KEYSTORE**

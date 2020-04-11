@@ -51,7 +51,7 @@ We create the following standalone bundles:
  * 64bit archives (`.tar.gz`) on macOS
  * 32bit and 64bit archives (`.zip`) and installers (`.exe`) on Windows
 
-For all archives we provide separate ones containing only Geth, and separate ones containing Geth along with all the developer tools from our repository (`abigen`, `bootnode`, `disasm`, `evm`, `rlpdump`). Please see our [`README`](https://github.com/Smilo-platform/go-smilo#executables) for more information about these executables.
+For all archives we provide separate ones containing only Geth, and separate ones containing Geth along with all the developer tools from our repository (`abigen`, `bootnode`, `disasm`, `evm`, `rlpdump`). Please see our [`README`](https://github.com/smilofoundation/go-smilo#executables) for more information about these executables.
 
 To download these bundles, please head the [Go Smilo Downloads](https://geth.smilo.org/downloads) page.
 
@@ -87,13 +87,13 @@ Go Smilo (as its name implies) is written in [Go](https://golang.org), and as su
 Assuming you have Go installed, you can download our project via:
 
 ```
-go get -d github.com/Smilo-platform/go-smilo
+go get -d github.com/smilofoundation/go-smilo
 ```
 
 The above command will checkout the default version of Go Smilo into your local `GOPATH` work space, but it will not build any executables for you. To do that you can either build one specifically:
 
 ```
-go install github.com/Smilo-platform/go-smilo/cmd/geth
+go install github.com/smilofoundation/go-smilo/cmd/geth
 ```
 
 Or you can also build the entire project and install `geth` along with all developer tools by running `go install ./...` in the repository root inside your `GOPATH` work space.
@@ -103,7 +103,7 @@ Or you can also build the entire project and install `geth` along with all devel
 If you do not want to set up Go work spaces on your machine, only build `geth` and forget about the build process, you can clone our repository directly into a folder of your choosing and invoke `make`, which will configure everything for a temporary build and clean up after itself:
 
 ```
-git clone https://github.com/Smilo-platform/go-smilo.git
+git clone https://github.com/smilofoundation/go-smilo.git
 cd go-smilo
 make geth
 ```

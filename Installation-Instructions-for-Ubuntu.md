@@ -24,7 +24,7 @@ You can alternatively install only the `geth` CLI with `apt-get install geth` if
 Clone the repository to a directory of your choosing:
 
 ```shell
-git clone https://github.com/Smilo-platform/go-smilo
+git clone https://github.com/smilofoundation/go-smilo
 ```
 Install latest distribution of [Go](https://golang.org/) if you don't have it already.
 

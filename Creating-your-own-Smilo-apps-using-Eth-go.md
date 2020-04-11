@@ -1,8 +1,8 @@
-The modular nature of Go and the Smilo Go implementation, [eth-go](https://github.com/Smilo-platform/eth-go), make it very easy to build your own Smilo native applications. 
+The modular nature of Go and the Smilo Go implementation, [eth-go](https://github.com/smilofoundation/eth-go), make it very easy to build your own Smilo native applications. 
 
 This post will cover the minimal steps required to build an native Smilo application.
 
-Smilo comes with a global config found in the [ethutil](https://github.com/Smilo-platform/eth-go/tree/master/ethutil) package. The global config requires you to set a base path to store it's files (database, settings, etc).
+Smilo comes with a global config found in the [ethutil](https://github.com/smilofoundation/eth-go/tree/master/ethutil) package. The global config requires you to set a base path to store it's files (database, settings, etc).
 
 ```go
 func main() {
@@ -13,7 +13,7 @@ func main() {
 
 ReadConfig takes four arguments. The data folder to use, a log flag, a globalConf instance and an id string to identify your app to other nodes in the network.
 
-Once you've configured the global config you can set up and create your Smilo node. The Smilo Object, or Node, will handle all trafic from and to the Smilo network as well as handle all incoming block and transactions. A new node can be created through the `new` method found in [eth-go](https://github.com/Smilo-platform/eth-go).
+Once you've configured the global config you can set up and create your Smilo node. The Smilo Object, or Node, will handle all trafic from and to the Smilo network as well as handle all incoming block and transactions. A new node can be created through the `new` method found in [eth-go](https://github.com/smilofoundation/eth-go).
 
 ```go
 func main() {
@@ -72,8 +72,8 @@ Once the base Smilo stack has been set up it's time to fire up its engines and c
 package main
 
 import (
-		"github.com/Smilo-platform/eth-go"
-		"github.com/Smilo-platform/eth-go/ethutil"
+		"github.com/smilofoundation/eth-go"
+		"github.com/smilofoundation/eth-go/ethutil"
 )
 
 func main() {

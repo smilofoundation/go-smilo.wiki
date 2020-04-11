@@ -1,6 +1,6 @@
 Smilo implements a **javascript runtime environment** (JSRE) that can be used in either interactive (console) or non-interactive (script) mode.
  
-Smilo's Javascript console exposes the full [web3 JavaScript Dapp API](https://github.com/Smilo-platform/wiki/wiki/JavaScript-API) and the [admin API](https://github.com/Smilo-platform/go-smilo/wiki/JavaScript-Console#javascript-console-api).
+Smilo's Javascript console exposes the full [web3 JavaScript Dapp API](https://github.com/smilofoundation/wiki/wiki/JavaScript-API) and the [admin API](https://github.com/smilofoundation/go-smilo/wiki/JavaScript-Console#javascript-console-api).
 
 ## Interactive use: the JSRE REPL  Console
 
@@ -69,6 +69,6 @@ In addition to the full functionality of JS (as per ECMA5), the smilo JSRE is au
 
 # Management APIs
 
-Beside the official [DApp API](https://github.com/Smilo-platform/wiki/wiki/JSON-RPC) interface the go smilo node has support for additional management API's. These API's are offered using [JSON-RPC](http://www.jsonrpc.org/specification) and follow the same conventions as used in the DApp API. The go smilo package comes with a console client which has support for all additional API's.
+Beside the official [DApp API](https://github.com/smilofoundation/wiki/wiki/JSON-RPC) interface the go smilo node has support for additional management API's. These API's are offered using [JSON-RPC](http://www.jsonrpc.org/specification) and follow the same conventions as used in the DApp API. The go smilo package comes with a console client which has support for all additional API's.
 
-[The management API has its own wiki page](https://github.com/Smilo-platform/go-smilo/wiki/Management-APIs).
+[The management API has its own wiki page](https://github.com/smilofoundation/go-smilo/wiki/Management-APIs).

@@ -1,43 +1,43 @@
-[Main Smilo Wiki](https://github.com/Smilo-platform/wiki/wiki)
+[Main Smilo Wiki](https://github.com/smilofoundation/wiki/wiki)
 
 ### Install and build  
 
-[Installing Smilo](https://github.com/Smilo-platform/go-smilo/wiki/Building-Smilo)
+[Installing Smilo](https://github.com/smilofoundation/go-smilo/wiki/Building-Smilo)
 
-[Developers' Guide](https://github.com/Smilo-platform/go-smilo/wiki/Developers%27-Guide)
+[Developers' Guide](https://github.com/smilofoundation/go-smilo/wiki/Developers%27-Guide)
 
 ### Usage
 
-[Managing Accounts](https://github.com/Smilo-platform/go-smilo/wiki/Managing-your-accounts)
+[Managing Accounts](https://github.com/smilofoundation/go-smilo/wiki/Managing-your-accounts)
 
-[Mining](https://github.com/Smilo-platform/go-smilo/wiki/Mining)
+[Mining](https://github.com/smilofoundation/go-smilo/wiki/Mining)
 
-[Contract Tutorial](https://github.com/Smilo-platform/go-smilo/wiki/Contract-Tutorial)
+[Contract Tutorial](https://github.com/smilofoundation/go-smilo/wiki/Contract-Tutorial)
 
 ### Interface Documentation
 
-[Command Line Options](https://github.com/Smilo-platform/go-smilo/wiki/Command-Line-Options)
+[Command Line Options](https://github.com/smilofoundation/go-smilo/wiki/Command-Line-Options)
 
-[JavaScript Console](https://github.com/Smilo-platform/go-smilo/wiki/JavaScript-Console)
+[JavaScript Console](https://github.com/smilofoundation/go-smilo/wiki/JavaScript-Console)
 
-[Management API](https://github.com/Smilo-platform/go-smilo/wiki/Management-APIs)
+[Management API](https://github.com/smilofoundation/go-smilo/wiki/Management-APIs)
 
-[JSON-RPC server](https://github.com/Smilo-platform/wiki/wiki/JSON-RPC)
+[JSON-RPC server](https://github.com/smilofoundation/wiki/wiki/JSON-RPC)
 
 ### Issues
 
-[FAQ](https://github.com/Smilo-platform/go-smilo/wiki/FAQ)
+[FAQ](https://github.com/smilofoundation/go-smilo/wiki/FAQ)
 
-[Reporting issues](https://github.com/Smilo-platform/go-smilo/wiki/geth#reporting)
+[Reporting issues](https://github.com/smilofoundation/go-smilo/wiki/geth#reporting)
 
-[Community and support](https://github.com/Smilo-platform/go-smilo/wiki/geth#community-and-support)
+[Community and support](https://github.com/smilofoundation/go-smilo/wiki/geth#community-and-support)
 
-[Issue handling workflow](https://github.com/Smilo-platform/go-smilo/wiki/Issue-handling-workflow) (draft proposal)
+[Issue handling workflow](https://github.com/smilofoundation/go-smilo/wiki/Issue-handling-workflow) (draft proposal)
 
 ### Developers
 
-[Mobile Clients](https://github.com/Smilo-platform/go-smilo/wiki/Mobile-Clients:-Libraries-and-Inproc-Smilo-Nodes)
+[Mobile Clients](https://github.com/smilofoundation/go-smilo/wiki/Mobile-Clients:-Libraries-and-Inproc-Smilo-Nodes)
 
-[Native DApps](https://github.com/Smilo-platform/go-smilo/wiki/Native-DApps:-Go-bindings-to-Smilo-contracts)
+[Native DApps](https://github.com/smilofoundation/go-smilo/wiki/Native-DApps:-Go-bindings-to-Smilo-contracts)
 
-[Active go-smilo projects](https://github.com/Smilo-platform/go-smilo/wiki/Active-go-smilo-projects)
+[Active go-smilo projects](https://github.com/smilofoundation/go-smilo/wiki/Active-go-smilo-projects)

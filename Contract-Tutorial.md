@@ -96,7 +96,7 @@ If you have the SolC Solidity Compiler installed,  you need now reformat by remo
 
 #### Compile from source
 
-    git clone https://github.com/Smilo-platform/cpp-smilo.git
+    git clone https://github.com/smilofoundation/cpp-smilo.git
     mkdir cpp-smilo/build
     cd cpp-smilo/build
     cmake -DJSONRPC=OFF -DMINER=OFF -DETHKEY=OFF -DSERPENT=OFF -DGUI=OFF -DTESTS=OFF -DJSCONSOLE=OFF ..
@@ -401,9 +401,9 @@ This also means that the owner of the coin can update the coin by pointing the r
 
 ### Learn More 
 
-* [Meta coin standard](https://github.com/Smilo-platform/wiki/wiki/Standardized_Contract_APIs) is a proposed standardization of function names for coin and token contracts, to allow them to be automatically added to other smilo contract that utilizes trading, like exchanges or escrow.
+* [Meta coin standard](https://github.com/smilofoundation/wiki/wiki/Standardized_Contract_APIs) is a proposed standardization of function names for coin and token contracts, to allow them to be automatically added to other smilo contract that utilizes trading, like exchanges or escrow.
 
-* [Formal proofing](https://github.com/Smilo-platform/wiki/wiki/Smilo-Natural-Specification-Format#documentation-output) is a way where the contract developer will be able to assert some invariant qualities of the contract, like the total cap of the coin. *Not yet implemented*.
+* [Formal proofing](https://github.com/smilofoundation/wiki/wiki/Smilo-Natural-Specification-Format#documentation-output) is a way where the contract developer will be able to assert some invariant qualities of the contract, like the total cap of the coin. *Not yet implemented*.
 
 
 

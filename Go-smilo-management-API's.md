@@ -1,1 +1,1 @@
-Moved: [Management APIs](https://github.com/Smilo-platform/go-smilo/wiki/Management-APIs)
+Moved: [Management APIs](https://github.com/smilofoundation/go-smilo/wiki/Management-APIs)

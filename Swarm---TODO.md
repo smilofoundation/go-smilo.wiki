@@ -28,7 +28,7 @@
 
 ## APIs
 - DAPP API - js integration (Fabian, Alex)
-- mist dapp storage scheme, url->hash mapping (Fabian, Alex) https://github.com/Smilo-platform/go-smilo/wiki/URL-Scheme
+- mist dapp storage scheme, url->hash mapping (Fabian, Alex) https://github.com/smilofoundation/go-smilo/wiki/URL-Scheme
 
 # Discuss alternatives 
 

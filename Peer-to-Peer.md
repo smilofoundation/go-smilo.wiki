@@ -1,10 +1,10 @@
-The peer to peer package ([go-smilo/p2p](https://github.com/Smilo-platform/go-smilo/tree/develop/p2p)) allows you to rapidly and easily add peer to peer networking to any type of application. The p2p package is set up in a modular structure and extending the p2p with your own additional sub protocols is easy and straight forward.
+The peer to peer package ([go-smilo/p2p](https://github.com/smilofoundation/go-smilo/tree/develop/p2p)) allows you to rapidly and easily add peer to peer networking to any type of application. The p2p package is set up in a modular structure and extending the p2p with your own additional sub protocols is easy and straight forward.
 
 Starting the p2p service only requires you setup a `p2p.Server{}` with a few settings:
 
 ```go
-import "github.com/Smilo-platform/go-smilo/crypto"
-import "github.com/Smilo-platform/go-smilo/p2p"
+import "github.com/smilofoundation/go-smilo/crypto"
+import "github.com/smilofoundation/go-smilo/p2p"
 
 nodekey, _ := crypto.GenerateKey()
 srv := p2p.Server{
@@ -92,8 +92,8 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/Smilo-platform/go-smilo/crypto"
-	"github.com/Smilo-platform/go-smilo/p2p"
+	"github.com/smilofoundation/go-smilo/crypto"
+	"github.com/smilofoundation/go-smilo/p2p"
 )
 
 const messageId = 0

@@ -7,18 +7,18 @@
 - http://www.amazon.co.uk/Swarmwise-Tactical-Manual-Changing-World/dp/1463533152/
 
 ## Docs & specs
-- TODO: https://github.com/Smilo-platform/go-smilo/wiki/Swarm---TODO
-- Dani & Viktor on public wiki: https://github.com/Smilo-platform/wiki/wiki/Distributed-Preimage-Archive
-- Dani on swarm hash: https://github.com/Smilo-platform/wiki/wiki/Swarm-Hash
+- TODO: https://github.com/smilofoundation/go-smilo/wiki/Swarm---TODO
+- Dani & Viktor on public wiki: https://github.com/smilofoundation/wiki/wiki/Distributed-Preimage-Archive
+- Dani on swarm hash: https://github.com/smilofoundation/wiki/wiki/Swarm-Hash
 - Dani on incentive system: https://github.com/ethersphere/swarm/blob/master/doc/incentives.md 
-- The swarm smart contract: https://github.com/Smilo-platform/go-smilo/wiki/Swarm-Contract
-- gav on url-hint https://github.com/Smilo-platform/wiki/wiki/URL-Hint-Protocol
-- Gav on public wiki: https://github.com/Smilo-platform/cpp-smilo/wiki/Swarm
+- The swarm smart contract: https://github.com/smilofoundation/go-smilo/wiki/Swarm-Contract
+- gav on url-hint https://github.com/smilofoundation/wiki/wiki/URL-Hint-Protocol
+- Gav on public wiki: https://github.com/smilofoundation/cpp-smilo/wiki/Swarm
 - network (DEVp2p)
-  - https://github.com/Smilo-platform/go-smilo/wiki/Peer-to-Peer
-  - Smilo node discovery protocol on UDP: https://github.com/Smilo-platform/go-smilo/wiki/RLPx-----Node-Discovery-Protocol
-  - on kademlia: https://github.com/Smilo-platform/wiki/wiki/Cademlia-Peer-Selection
-  - Multi-protocol peer selection https://github.com/Smilo-platform/go-smilo/wiki/Multi-protocol-peer-selection
+  - https://github.com/smilofoundation/go-smilo/wiki/Peer-to-Peer
+  - Smilo node discovery protocol on UDP: https://github.com/smilofoundation/go-smilo/wiki/RLPx-----Node-Discovery-Protocol
+  - on kademlia: https://github.com/smilofoundation/wiki/wiki/Cademlia-Peer-Selection
+  - Multi-protocol peer selection https://github.com/smilofoundation/go-smilo/wiki/Multi-protocol-peer-selection
 
 ## Talks
 - https://twitter.com/smiloproject/status/538030376858693633
@@ -45,12 +45,12 @@
 - https://forum.smilo.org/discussion/comment/7593/#Comment_7593
 
 ## Code 
-- bzz PR: https://github.com/Smilo-platform/go-smilo/pull/255, 
+- bzz PR: https://github.com/smilofoundation/go-smilo/pull/255, 
 - repo https://github.com/ethersphere/go-smilo/tree/bzz/
-- smilo p2p: https://github.com/Smilo-platform/go-smilo/p2p
-- peer selection, peer pool: https://github.com/Smilo-platform/go-smilo/pull/253 
+- smilo p2p: https://github.com/smilofoundation/go-smilo/p2p
+- peer selection, peer pool: https://github.com/smilofoundation/go-smilo/pull/253 
 - p2p cademlia branch (discontinued): https://github.com/ethersphere/go-smilo/tree/kademlia
-- Felix's node discovery code: https://github.com/Smilo-platform/go-smilo/tree/develop/p2p/discover
+- Felix's node discovery code: https://github.com/smilofoundation/go-smilo/tree/develop/p2p/discover
 
 # Alternatives
 

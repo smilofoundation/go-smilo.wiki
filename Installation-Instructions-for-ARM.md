@@ -1,6 +1,6 @@
 # Installation Instructions for ARM
 
-Geth is built for ARM using cross-compilation. See [Cross compiling Smilo](https://github.com/Smilo-platform/go-smilo/wiki/Cross-compiling-Smilo) for more details.
+Geth is built for ARM using cross-compilation. See [Cross compiling Smilo](https://github.com/smilofoundation/go-smilo/wiki/Cross-compiling-Smilo) for more details.
 
 ## RasPi 2
 
@@ -8,4 +8,4 @@ Geth is built for ARM using cross-compilation. See [Cross compiling Smilo](https
 1. Copy it to a location in $PATH (i.e. /usr/local/bin)
 1. Run `geth`
 
-Further details: https://github.com/Smilo-platform/wiki/wiki/Raspberry-Pi-instructions
+Further details: https://github.com/smilofoundation/wiki/wiki/Raspberry-Pi-instructions

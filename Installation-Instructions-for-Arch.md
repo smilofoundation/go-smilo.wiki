@@ -16,7 +16,7 @@ pacman -S git go gcc
 
 Download and build geth
 ```shell
-git clone https://github.com/Smilo-platform/go-smilo
+git clone https://github.com/smilofoundation/go-smilo
 cd go-smilo
 make geth
 ```

@@ -34,7 +34,7 @@ Ports are slightly more up to date (1.8.14 at the time of writing)
 Clone the repository to a directory of your choosing:
 
 ```shell
-git clone https://github.com/Smilo-platform/go-smilo
+git clone https://github.com/smilofoundation/go-smilo
 ```
 
 Building `geth` requires the Go compiler:

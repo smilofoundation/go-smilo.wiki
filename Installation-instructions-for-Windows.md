@@ -51,7 +51,7 @@ C:\Users\xxx> set "Path=%USERPROFILE%\bin;%Path%"
 C:\Users\xxx> setx GOPATH "%GOPATH%"
 C:\Users\xxx> setx Path "%Path%"
 C:\Users\xxx> mkdir src\github.com\smilo
-C:\Users\xxx> git clone https://github.com/Smilo-platform/go-smilo src\github.com\smilo\go-smilo
+C:\Users\xxx> git clone https://github.com/smilofoundation/go-smilo src\github.com\smilo\go-smilo
 C:\Users\xxx> cd src\github.com\smilo\go-smilo
 C:\Users\xxx> go get -u -v golang.org/x/net/context
 ```

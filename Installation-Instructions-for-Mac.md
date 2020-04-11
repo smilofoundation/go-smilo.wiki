@@ -22,7 +22,7 @@ You should now be able to run `geth` and connect to the network.
 
 Make sure to check the different options and commands with `geth --help`
 
-For options and patches, see: https://github.com/Smilo-platform/homebrew-smilo
+For options and patches, see: https://github.com/smilofoundation/homebrew-smilo
 
 ## Building from source
 
@@ -31,7 +31,7 @@ For options and patches, see: https://github.com/Smilo-platform/homebrew-smilo
 Clone the repository to a directory of your choosing:
 
 ```shell
-git clone https://github.com/Smilo-platform/go-smilo
+git clone https://github.com/smilofoundation/go-smilo
 ```
 
 Building `geth` requires the Go compiler:
